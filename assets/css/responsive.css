@@ -1,0 +1,212 @@
+
+/*========== XL-DESKTOP : BETWEEN 1200px TO 1400PX. ==========*/
+@media (min-width: 1200px) and (max-width: 1400px) {
+   /* GLOBAL */
+   .container {
+      max-width: 1200px;
+   }
+   .full-section {
+      height: 900px;
+   }
+   h1 {
+     font-size: 38px;
+   }
+   h2 {
+     font-size: 35px;
+   }
+   h3 {
+     font-size: 30px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER AREA */
+   .mainmenu {
+      font-size: 1.3em;
+   }
+   /* HEADER AREA// */
+
+   /* HERO AREA */
+   .hero-area .site-btn {
+      font-size: 1.6em;
+   }
+   /* HERO AREA// */
+}
+
+/*========== LG + MD : BETWEEN 768PX TO 1199PX. ==========*/
+@media (min-width: 768px) and (max-width: 1199px) {
+   /* GLOBAL */
+   h1 {font-size: 32px;}
+   h2 {font-size: 28px;}
+   h3 {font-size: 25px;}
+   h4 {font-size: 22px;}
+   h5 {font-size: 18px;}
+   h6 {font-size: 15px;}
+   body {
+      font-size: 15px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER AREA */
+   .mainmenu {
+      font-size: 1.4em;
+   }
+   .logo img {
+      width: 6.5em;
+   }
+   /* HEADER AREA// */
+
+   /* HERO AREA */
+   .hero-area .site-btn {
+      font-size: 1.5em;
+   }
+   .hero-text-slider {
+      width: 100%;
+   }
+   .hero-area::before{
+      opacity: .5;
+    }
+   /* HERO AREA// */
+
+   /* FEATURE AREA */
+   .feature-area {
+      justify-content: center;
+   }
+   /* FEATURE AREA// */
+
+}
+
+/*========== LG-DESKTOP : BETWEEN 992PX TO 1199px. ==========*/
+@media (min-width: 992px) and (max-width: 1199px) {
+   /* GLOBAL */
+   .container {
+      max-width: 920px;
+   }
+   .full-section {
+      height: 900px;
+   }
+   /* GLOBAL// */
+}
+
+/*========== MD-TABLET : BETWEEN 768PX TO 991PX ==========*/
+@media (min-width: 768px) and (max-width: 991px) {
+   /* GLOBAL */
+   .container {
+      max-width: 750px;
+   }
+   body {
+      font-size: 14px;
+   }
+   .full-section {
+      height: 700px;
+   }
+   /* GLOBAL// */
+
+}
+
+/*========== SMALL MOBILE : SMALLER THEN 767PX ==========*/
+@media (max-width: 767px) {
+   /* GLOBAL */
+   h1 {font-size: 32px;}
+   h2 {font-size: 24px;}
+   h3 {font-size: 22px;}
+   h4 {font-size: 20px;}
+   h5 {font-size: 18px;}
+   h6 {font-size: 14px;}
+   body {
+      font-size: 14px;
+   }
+   .scroll-up {
+      font-size: .9em;
+   }
+   .header-area .container {
+      max-width: 100%;
+   }
+   /* GLOBAL// */
+
+   /* HEADER AREA */
+   .logo img {
+      width: 5em;
+   }
+   .header-area.sticky .logo img {
+      width: 3.5em;
+   }
+   .header-area {
+      padding: .9em 0;
+   }
+   .header-area.sticky {
+      padding: .5em 0;
+   }
+   /* HEADER AREA// */
+
+   /* HERO AREA */
+   .full-section {
+      height: 100vh;
+   }
+   .hero-area::before{
+     opacity: .2;
+   }
+   .hero-area .site-btn {
+      font-size: 1.55em;
+      margin-left: .5em;
+   }
+   .hero-area .brands {
+      bottom: 23vh;
+      top: auto;
+      left: 0;
+      width: auto;
+      padding: 0 15px;
+      transform: translateY(100%);
+    }
+    .collection-area,
+    .hero-area {
+      justify-content: flex-end;
+    }
+    .hero-area {
+      padding-bottom: 26vh;
+    }
+    .hero-text-slider {
+      padding-left: 2.2em;
+      width: 100%;
+   }
+   .slick-dots {
+      left: 1.2em;
+   }
+   .site-btn {
+      font-size: 1.4em;
+   }
+   /* HERO AREA// */
+
+   /* FEATURE AREA */
+   .feature-area {
+      justify-content: center;
+   }
+   .feature-content img {
+      max-width: 100%;
+      width: 100%;
+   }
+   /* FEATURE AREA// */
+
+   /* TEAM AREA */
+   .team-info a {
+      font-size: 1.5em;
+      padding: 0.1em 1.5em;
+   }
+   .team-text {
+      font-size: .8em;
+   }
+   .team-slide {
+      margin-top: 0;
+   }
+   .team-slide {
+      margin-top: var(--bs-gutter-y) !important;
+   }
+   /* TEAM AREA// */
+}
+
+/*========== LARGE MOBILE : BETWEEN 480PX TO 767PX ==========*/
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+   .container {
+      max-width: 350px;
+   }
+}
+
